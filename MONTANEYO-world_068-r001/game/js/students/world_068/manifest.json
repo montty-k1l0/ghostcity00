@@ -1,0 +1,15 @@
+{
+  "id": "world_068",
+  "name": "MONTANEYO — Starter Project",
+  "author": "Teacher starter for MONTANEYO",
+  "description": "Recover the repair core, clear two turrets and reach the exit.",
+  "iconColor": "orange",
+  "position": {
+    "x": 832,
+    "y": 384
+  },
+  "width": 32,
+  "height": 32,
+  "levelId": "world_068_level",
+  "rewardId": "key_world_068"
+}
